@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Video chat bubble with a stethoscope">
+  <rect width="400" height="220" fill="#eaf2fb"/>
+  <!-- chat bubble -->
+  <rect x="70" y="40" width="200" height="120" rx="16" fill="#2f6db5"/>
+  <path d="M120 160 l0 28 l30 -28 z" fill="#2f6db5"/>
+  <!-- play / video icon inside bubble -->
+  <circle cx="170" cy="100" r="34" fill="#ffffff"/>
+  <path d="M160 84 l24 16 l-24 16 z" fill="#2f6db5"/>
+  <!-- stethoscope -->
+  <path d="M300 60 v40 a26 26 0 0 1 -52 0 v-30" fill="none" stroke="#15395b" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="248" cy="58" r="6" fill="#15395b"/>
+  <circle cx="300" cy="58" r="6" fill="#15395b"/>
+  <circle cx="274" cy="148" r="16" fill="#e8743b"/>
+  <circle cx="274" cy="148" r="7" fill="#ffffff"/>
+</svg>

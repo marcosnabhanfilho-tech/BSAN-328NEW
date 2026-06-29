@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VitalLink - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link helps keyboard and screen reader users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="bar">
+      <h1 class="logo">VitalLink</h1>
+      <nav>
+        <!-- Navicon menu from Tutorial 5: hidden on wide screens, shown on phones -->
+        <a href="#" id="navicon">&#9776;</a>
+        <ul>
+          <li><a href="index.html" class="current">Home</a></li>
+          <li><a href="services.html">Care Programs</a></li>
+          <li><a href="appointment.html">Book a Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Healthcare that comes to you</h2>
+        <p>VitalLink connects you with licensed providers and guided wellness
+           programs from your phone or computer. Book a virtual visit, track
+           your goals, and get care without the waiting room.</p>
+        <a class="button" href="appointment.html">Book a Visit</a>
+      </div>
+      <img src="hero.svg"
+           alt="A smartphone showing a video call with a doctor next to a heart with a pulse line">
+    </section>
+
+    <section>
+      <h2>How VitalLink helps</h2>
+      <!-- Each card is a clickable image that links to another page -->
+      <div class="cards">
+        <article class="card">
+          <a href="appointment.html">
+            <img src="consult.svg"
+                 alt="A video chat bubble with a stethoscope, representing an online doctor visit">
+            <span class="label">Book a virtual visit</span>
+          </a>
+        </article>
+        <article class="card">
+          <a href="services.html">
+            <img src="programs.svg"
+                 alt="A clipboard checklist with a heart, representing guided wellness programs">
+            <span class="label">Explore care programs</span>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Marcos Nabhan &middot; Copyright &copy; 2026</p>
+  </footer>
+</body>
+</html>

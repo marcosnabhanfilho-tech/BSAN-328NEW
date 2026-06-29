@@ -1,0 +1,313 @@
+/* ==========================================================================
+   VitalLink - shared styles for all pages
+   Techniques from the textbook: selectors and colors (Tutorial 2), the box
+   model and floats/positioning (Tutorials 2-3), media queries and the navicon
+   menu (Tutorial 5).
+   ========================================================================== */
+
+/* Reset-style rule so width includes padding and border (box-sizing) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  color: #15395b;
+}
+
+a {
+  color: #2f6db5;
+}
+
+/* ---- Skip link: a link that jumps to the main content using its id ---- */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background-color: #15395b;
+  color: #ffffff;
+  padding: 10px 14px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+}
+
+/* ---- Header and navigation ---- */
+header {
+  background-color: #15395b;
+  color: #ffffff;
+}
+
+.bar {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 4px 2px;
+}
+
+nav a:hover,
+nav a.current {
+  border-bottom: 2px solid #e8743b;
+}
+
+/* The navicon (hamburger) is hidden on wide screens, shown on phones */
+#navicon {
+  display: none;
+  color: #ffffff;
+  font-size: 1.6rem;
+  text-decoration: none;
+}
+
+/* ---- Hero (home page) ---- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  background-color: #eaf2fb;
+  border-radius: 10px;
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.hero-text {
+  flex: 1 1 300px;
+}
+
+.hero-text h2 {
+  margin-top: 0;
+  font-size: 1.9rem;
+}
+
+.hero img {
+  flex: 1 1 280px;
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+}
+
+/* ---- Buttons ---- */
+.button {
+  display: inline-block;
+  background-color: #e8743b;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.button:hover {
+  background-color: #cf5f2b;
+}
+
+/* ---- Clickable image cards (home page) ---- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 260px;
+  border: 1px solid #d8e1ec;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.card a {
+  display: block;
+  text-decoration: none;
+  color: #15395b;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background-color: #eaf2fb;
+}
+
+.card .label {
+  padding: 14px;
+  font-weight: bold;
+}
+
+/* ---- Table ---- */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+caption {
+  text-align: left;
+  font-style: italic;
+  color: #5b6b7b;
+  margin-bottom: 10px;
+}
+
+th, td {
+  border: 1px solid #d8e1ec;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+thead th {
+  background-color: #15395b;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eaf2fb;
+}
+
+/* ---- Form ---- */
+fieldset {
+  border: 1px solid #d8e1ec;
+  border-radius: 8px;
+  margin: 0 0 22px;
+  padding: 16px 18px;
+}
+
+legend {
+  font-weight: bold;
+  color: #15395b;
+  padding: 0 6px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #d8e1ec;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+/* Visible outline when an element is focused (helps keyboard users) */
+a:focus,
+input:focus,
+select:focus,
+textarea:focus,
+.button:focus {
+  outline: 3px solid #e8743b;
+  outline-offset: 2px;
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: #15395b;
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Responsive design - the layout changes on small screens (Tutorial 5)
+   ========================================================================== */
+@media screen and (max-width: 700px) {
+  /* Let the nav take a full-width row and push the navicon to the right */
+  nav {
+    width: 100%;
+    text-align: right;
+  }
+
+  #navicon {
+    display: inline-block;
+  }
+
+  /* Hide the menu until the navicon is hovered/tapped */
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+  }
+
+  /* Reveal the menu on hover, and keep it open while over the menu itself */
+  #navicon:hover + ul,
+  nav ul:hover {
+    display: flex;
+  }
+
+  nav li {
+    border-top: 1px solid #2c557d;
+  }
+
+  nav a {
+    display: block;
+    padding: 10px 0;
+  }
+
+  .hero {
+    padding: 20px;
+  }
+
+  .hero-text h2 {
+    font-size: 1.5rem;
+  }
+}

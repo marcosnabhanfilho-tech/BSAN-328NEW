@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Clipboard checklist with a heart">
+  <rect width="400" height="220" fill="#eaf2fb"/>
+  <!-- clipboard -->
+  <rect x="130" y="30" width="140" height="170" rx="12" fill="#ffffff" stroke="#d8e1ec" stroke-width="2"/>
+  <rect x="170" y="22" width="60" height="22" rx="6" fill="#15395b"/>
+  <!-- checklist rows -->
+  <g>
+    <circle cx="158" cy="78" r="9" fill="#2f6db5"/>
+    <path d="M153 78 l4 4 l7 -8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="176" y="73" width="74" height="9" rx="4" fill="#d8e1ec"/>
+  </g>
+  <g>
+    <circle cx="158" cy="108" r="9" fill="#2f6db5"/>
+    <path d="M153 108 l4 4 l7 -8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="176" y="103" width="74" height="9" rx="4" fill="#d8e1ec"/>
+  </g>
+  <g>
+    <circle cx="158" cy="138" r="9" fill="#cdd9e8"/>
+    <rect x="176" y="133" width="74" height="9" rx="4" fill="#d8e1ec"/>
+  </g>
+  <!-- heart -->
+  <path d="M200 188 l-12 -12 a12 12 0 1 1 12 -17 a12 12 0 1 1 12 17 z" fill="#e8743b"/>
+</svg>

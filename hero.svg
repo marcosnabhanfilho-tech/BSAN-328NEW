@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Phone video call with a doctor and a heart pulse line">
+  <rect width="400" height="300" fill="#eaf2fb"/>
+  <!-- phone body -->
+  <rect x="130" y="40" width="140" height="220" rx="22" fill="#15395b"/>
+  <rect x="143" y="62" width="114" height="176" rx="8" fill="#ffffff"/>
+  <!-- video area -->
+  <rect x="143" y="62" width="114" height="120" rx="8" fill="#2f6db5"/>
+  <!-- doctor: shoulders + head -->
+  <path d="M168 182 a32 32 0 0 1 64 0 z" fill="#ffffff"/>
+  <circle cx="200" cy="112" r="24" fill="#ffd9b8"/>
+  <path d="M178 108 a22 22 0 0 1 44 0 v-6 a22 22 0 0 0 -44 0 z" fill="#15395b"/>
+  <!-- medical cross on coat -->
+  <rect x="197" y="158" width="6" height="22" fill="#e8743b"/>
+  <rect x="189" y="166" width="22" height="6" fill="#e8743b"/>
+  <!-- heart + pulse below screen -->
+  <path d="M200 214 l-8 -8 a8.5 8.5 0 1 1 8 -12 a8.5 8.5 0 1 1 8 12 z" fill="#e8743b"/>
+  <polyline points="150 236 176 236 185 224 196 250 206 232 250 232" fill="none" stroke="#15395b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
