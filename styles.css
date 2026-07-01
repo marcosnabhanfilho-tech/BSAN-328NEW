@@ -310,4 +310,15 @@ footer {
   .hero-text h2 {
     font-size: 1.5rem;
   }
+
+  /* Shrink the table so all five columns fit within a phone screen */
+  table {
+    table-layout: fixed;
+    font-size: 0.8rem;
+  }
+
+  th, td {
+    padding: 6px 7px;
+    word-wrap: break-word;
+  }
 }
